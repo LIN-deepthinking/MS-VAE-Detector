@@ -7,7 +7,7 @@
 > **A clean, well-documented VAE baseline for unsupervised road anomaly detection — revealing when reconstruction-based methods fail and why.**
 
 <p align="center">
-  <img src="results/error_distribution.png" alt="Error Distribution" width="700">
+  <img src="assets/error_distribution.png" alt="Error Distribution" width="700">
 </p>
 
 ---
