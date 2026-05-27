@@ -1,4 +1,4 @@
-# MS-VAE-Detector: Multi-Scale Variational Autoencoder for Road Anomaly Detection
+# MS-VAE-Detector: Unsupervised Road Anomaly Detection with Multi-Scale VAE — PyTorch, MMEngine, 3D-Ready
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch 2.0](https://img.shields.io/badge/PyTorch-2.0-EE4C2C.svg)](https://pytorch.org/)
